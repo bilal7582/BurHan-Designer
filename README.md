@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.jpg" alt="BurHan Designer"></p>
+<p align="center"><img src="banner.jpg" alt="BurHan Designer"></p>
 
 # BurHan Designer
 
@@ -19,11 +19,11 @@ Embroidery digitizing on your Android phone: draw, type lettering, preview stitc
 
 | Home | Studio |
 |---|---|
-| <img src="screenshots/1.jpg" width="260"> | <img src="screenshots/2.jpg" width="260"> |
+| <img src="1.jpg" width="260"> | <img src="2.jpg" width="260"> |
 
 | Lettering | Stitch preview |
 |---|---|
-| <img src="screenshots/3.jpg" width="260"> | <img src="screenshots/4.jpg" width="260"> |
+| <img src="3.jpg" width="260"> | <img src="4.jpg" width="260"> |
 
 ## Install
 
