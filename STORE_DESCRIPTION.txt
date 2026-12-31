@@ -1,0 +1,27 @@
+APP NAME (max 30)
+BurHan Designer
+
+SHORT DESCRIPTION (max 80)
+Embroidery digitizing and lettering on your phone. Export DST and DSB files.
+
+FULL DESCRIPTION
+BurHan Designer is an embroidery digitizing app for Android.
+
+Draw your own shapes or bring in SVG artwork, choose a stitch type, preview the result and export a machine file.
+
+FEATURES
+• Run, satin, tatami fill, column and complex fill tools
+• Lettering with arc, circle, fixed line and custom baselines
+• Kerning, envelope, underlay and pull compensation
+• Node editing, shaping and sewing order
+• Open DST, DSB, PES, EXP and JEF designs
+• Export DST and DSB files
+• Works offline, with no ads
+
+Always test a design on scrap fabric before production.
+
+APK SHA-256:
+35bb27eab7ff421650312d92c1437ff1394a782c9b4da94570ec84c484d5bd0f
+
+Signing certificate SHA-256:
+66:02:F7:9B:2B:52:07:0F:70:A9:07:33:77:F4:0D:CB:F1:BF:DB:78:0F:3F:63:44:47:06:54:4D:49:39:85:9A
