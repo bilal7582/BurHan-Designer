@@ -1,4 +1,4 @@
-<p align="center"><img src="icon-512.jpg" alt="BurHan Designer"></p>
+<p align="center"><img src="icon-512.png" alt="BurHan Designer"></p>
 
 # BurHan Designer
 
